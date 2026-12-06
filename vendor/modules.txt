@@ -298,7 +298,7 @@ github.com/kr/pretty
 # github.com/kr/text v0.2.0
 ## explicit
 github.com/kr/text
-# github.com/longhorn/backupstore v0.0.0-20260722010828-e5f4ddc47e4d => /home/dev/Projects/other/longhorn_fix/backupstore
+# github.com/longhorn/backupstore v0.0.0-20260722010828-e5f4ddc47e4d => github.com/0byte-coding/backupstore v0.0.0-20261206012350-ae2a35b27041
 ## explicit; go 1.25.10
 github.com/longhorn/backupstore
 github.com/longhorn/backupstore/azblob
@@ -643,4 +643,4 @@ k8s.io/utils/keymutex
 ## explicit; go 1.23
 sigs.k8s.io/json
 sigs.k8s.io/json/internal/golang/encoding/json
-# github.com/longhorn/backupstore => /home/dev/Projects/other/longhorn_fix/backupstore
+# github.com/longhorn/backupstore => github.com/0byte-coding/backupstore v0.0.0-20261206012350-ae2a35b27041

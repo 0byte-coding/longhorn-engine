@@ -107,4 +107,4 @@ require (
 	sigs.k8s.io/json v0.0.0-20250730193827-2d320260d730 // indirect
 )
 
-replace github.com/longhorn/backupstore => /home/dev/Projects/other/longhorn_fix/backupstore
+replace github.com/longhorn/backupstore => github.com/0byte-coding/backupstore v0.0.0-20261206012350-ae2a35b27041

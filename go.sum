@@ -1,3 +1,5 @@
+github.com/0byte-coding/backupstore v0.0.0-20261206012350-ae2a35b27041 h1:EHrYkF2xOA+Bqa3GO5pcHOZMvHyudKAjiYcxiwfNLQg=
+github.com/0byte-coding/backupstore v0.0.0-20261206012350-ae2a35b27041/go.mod h1:Vb1kh30oG5znu8vpr/imYLzf6gq23mietPXrHtxSwVw=
 github.com/Azure/azure-sdk-for-go/sdk/azcore v1.16.0 h1:JZg6HRh6W6U4OLl6lk7BZ7BLisIzM9dG1R50zUk9C/M=
 github.com/Azure/azure-sdk-for-go/sdk/azcore v1.16.0/go.mod h1:YL1xnZ6QejvQHWJrX/AvhFl4WW4rqHVoKspWNVwFk0M=
 github.com/Azure/azure-sdk-for-go/sdk/azidentity v1.8.0 h1:B/dfvscEQtew9dVuoxqxrUKKv8Ih2f55PydknDamU+g=
@@ -318,3 +320,5 @@ sigs.k8s.io/json v0.0.0-20250730193827-2d320260d730 h1:IpInykpT6ceI+QxKBbEflcR5E
 sigs.k8s.io/json v0.0.0-20250730193827-2d320260d730/go.mod h1:mdzfpAEoE6DHQEN0uh9ZbOCuHbLK5wOm7dK4ctXE9Tg=
 sigs.k8s.io/randfill v1.0.0 h1:JfjMILfT8A6RbawdsK2JXGBR5AQVfd+9TbzrlneTyrU=
 sigs.k8s.io/randfill v1.0.0/go.mod h1:XeLlZ/jmk4i1HRopwe7/aU3H5n1zNUcX6TM94b3QxOY=
+github.com/0byte-coding/backupstore v0.0.0-20261206012350-ae2a35b27041 h1:EHrYkF2xOA+Bqa3GO5pcHOZMvHyudKAjiYcxiwfNLQg=
+github.com/0byte-coding/backupstore v0.0.0-20261206012350-ae2a35b27041/go.mod h1:Vb1kh30oG5znu8vpr/imYLzf6gq23mietPXrHtxSwVw=
